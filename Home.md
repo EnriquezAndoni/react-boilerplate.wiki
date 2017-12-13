@@ -6,3 +6,7 @@ This is the home page of my React Boilerplate documentation.
 
 * Technical guides.
 	* [Using Git Flow.](./gitflow)
+
+## Wiki features
+
+This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
