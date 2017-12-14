@@ -1,5 +1,17 @@
 # React Redux 
 
+### Table of contents
+
+* [Introduction.](#introduction)
+* [Actions.](#Actions)
+* [Reducers.](#Reducers)
+* [Creating a new task.](#creating-a-new-task)
+    * [- 1. Prepare local repository.](#-1-prepare-local-repository)
+    * [- 2. Create your feature.](#-2-create-your-feature)
+    * [- 3. Commit your changes.](#-3-commit-your-changes)
+    * [- 4. Finishing the feature.](#-4-finishing-the-feature)
+* [More information.](#more-information)
+
 ### Actions 
 Actions are JavaScript objects that describe any event that should update the application’s state. These objects must have a **type** property in order to distinguish the specific type of action that occurred.
 
