@@ -76,7 +76,9 @@ So, that brings us back to reduxsauce. Here's how we handle exporting the reduce
 
 So, that brings us back to reduxsauce. Here's how we handle exporting the reducer from our file:
  
-`export default createReducer(INITIAL_STATE, HANDLERS)`
+ ```javascript
+ export default createReducer(INITIAL_STATE, HANDLERS)
+ ```
 
 **Complete Example**
 
