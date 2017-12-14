@@ -1,22 +1,22 @@
 # React Redux 
 
-### Table of contents
+## Table of contents
 
 * [Introduction.](#introduction)
 * [Actions.](#actions)
 * [Reducers.](#reducers)
 * [Store.](#store)
 * [React Redux.](#react-redux)
-    * [- 1. mapStateToProps.](#-1-mapStateToProps)
-    * [- 2. Middleware.](#-2-Middleware)
+    * [ 1. mapStateToProps.](#1-mapStateToProps)
+    * [ 2. Middleware.](#2-Middleware)
 * [More information.](#more-information)
 
 
-### Introduction
+## Introduction
 
 react-boilerplate project uses Git Flow to manage branches, features and releases. Git Flow is a set of commands that encapsulates some Git commands in one. It makes easy to use the best practices on projects using Git. So, taking this into account, we are going to start using Git Flow.
 
-### Actions 
+## Actions 
 Actions are JavaScript objects that describe any event that should update the application’s state. These objects must have a **type** property in order to distinguish the specific type of action that occurred.
 
 ```
@@ -39,7 +39,7 @@ export function myAction ({ name }) {
 ```
 
 
-### Reducers 
+## Reducers 
 A reducer receives the current state and an action that was dispatched, then decides how to transform the current state into a brand new state based on the action it received.
 
 ```
@@ -54,7 +54,7 @@ function reducer (state, action) {
 ```
 
 
-### Store 
+## Store 
 The store holds the apps state, dispatches actions, calls reducers and receives (Stores) the new state.
 
 ```
@@ -71,7 +71,7 @@ store.subscribe(<listener function>)
 ```
 
 
-### React Redux
+## React Redux
 
 `connect()`  allows you to specify which components should receive which data from the store and **Provider** makes `connect()` work properly. Let’s dive into both of those a bit more.
 
@@ -83,8 +83,7 @@ store.subscribe(<listener function>)
 </Provider>
 ```
 
-
-### mapStateToProps()
+### 1. mapStateToProps()
 Allows you to specify which data from the store you want to be passed to your React component.
 
 * `mapStateToProps()` optional argument, **ownProps**, gives the access to props passed into a connected component.
@@ -97,8 +96,7 @@ const mapStateToProps = (state, ownProps) => ({
 export default connect(mapStateToProps)(MyComponent)
 ```
 
-
-### Combine Reducers 
+### 2. Combine Reducers 
 Redux’s `createStore()`  method only accepts one reducer! In order to create a valid store, we still need to figure out a way to combine more than one reducer.
 
 ```
@@ -109,7 +107,7 @@ export default combineReducers({
 ```
 
 
-### Middleware 
+### 3. Middleware
 Between the dispatching of actions and the reducer, it can be introduced a software called middleware to intercept the action before it ever reaches the reducer.
 
 Once middleware receives the action, it can then carry out a number of operations before passing the action along to the reducer, including: 
