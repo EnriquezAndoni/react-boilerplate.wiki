@@ -6,6 +6,7 @@ This is the home page of my React Boilerplate documentation.
 
 * React guides.
 	* [React Redux](./Redux)
+	* [Redux + Reduxsauce + Immutable](./Combination)
 	* [Middlewares configuration](./Middlewares)
          * [Redux Saga](./Saga)
          * [React Router Redux](./Router)
