@@ -37,14 +37,16 @@ Reduxsauce provides a few tools for working with Redux-based codebases.
 ### 1. createReducer
 
 Determining the initial state:
-````
+
+````javascript
 const INITIAL_STATE = Immutable({ name: null, age: null })
 ````
 
 **Running**
 
 A reducer is a function. It has 2 inbound parameters and returns the new state:
-```
+
+```javascript
 const sayHello = (state = INITIAL_STATE, action) => {
   const { age, name } = action
   return { ...state, age, name }
@@ -57,7 +59,7 @@ In Redux, all reducers fire in response to any action. It's up to the reducer to
 
 We can use a simple object registry to map action types to our reducer functions.
 
-```
+```javascript
 import Types from './actionTypes'
 
 export const HANDLERS = {
@@ -78,7 +80,7 @@ So, that brings us back to reduxsauce. Here's how we handle exporting the reduce
 
 **Complete Example**
 
-```
+```javascript
 // sampleReducer.js
 import { createReducer } from 'reduxsauce'
 import Types from './actionTypes'
@@ -107,7 +109,7 @@ export default createReducer(INITIAL_STATE, HANDLERS)
 
 Use `createTypes() to create the object representing your action types. It's whitespace friendly.
 
-```
+```javascript
 // Types.js
 import { createTypes } from 'reduxsauce'
 
@@ -124,7 +126,7 @@ export default createTypes(`
 
 Use createActions() to build yourself an object which contains Types and Creators.
 
-```
+```javascript
 import { createActions } from 'reduxsauce'
 
 const { Types, Creators } = createActions({
@@ -138,7 +140,7 @@ const { Types, Creators } = createActions({
 
 By passing an array of items, these become the parameters of the creator and are attached to the action.
 
-````
+````javascript
 Creators.loginRequest('steve', 'secret') 
 // { type: 'LOGIN_REQUEST', username: 'steve', password: 'secret' }
 ````

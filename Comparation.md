@@ -18,7 +18,7 @@ This is a full example of a normal Redux application
 
 **Actions file**
 
-```
+```javascript
 export const ADD_NAME = 'ADD_NAME'
 
 export function addName ({ name }) {
@@ -31,7 +31,7 @@ export function addName ({ name }) {
 
 **Reducers file** 
 
-```
+```javascript
 import { combineReducers } from 'redux'
 
 import {
@@ -59,7 +59,7 @@ export default combineReducers({
 
 **Index file**
 
-```
+```javascript
 import reducer from './reducers'
 import { createStore } from 'redux'
 import { Provider } from 'react-redux'
@@ -76,7 +76,7 @@ ReactDOM.render(
 
 **Component file**
 
-```
+```javascript
 import { user } from '../actions'
 
 this.props.addUsername({ name: 'My Name' })
@@ -98,7 +98,7 @@ export default connect(mapDispatchToProps)(Component)
 
 Contains Actions + Reducers with reduxsauce and seamless-immutable
 
-```
+```javascript
 import { createReducer, createActions } from 'reduxsauce'
 import Immutable from 'seamless-immutable'
 
@@ -128,7 +128,7 @@ export const reducer = createReducer(INITIAL_STATE, {
 
 **Create Store file**
 
-```
+```javascript
 import { combineReducers } from 'redux'
 import configureStore from './CreateStore'
 import { createStore } from 'redux'
@@ -145,7 +145,7 @@ export default () => {
 
 **Index file**
 
-```
+```javascript
 import reducer from './reducers'
 import { Provider } from 'react-redux'
 import createStore from './Redux'
