@@ -121,3 +121,8 @@ Once middleware receives the action, it can then carry out a number of operation
 `createStore(reducer, [enhancer])`
 
 Redux provides us with the `applyMiddleware()`  function that we can use as our enhancer argument. `applyMiddleware()`  can accept multiple arguments, so if needed, we can apply more than one middleware to an app. 
+
+
+## More information
+
+For more information visit [react](https://redux.js.org/docs/basics/UsageWithReact.html).
