@@ -96,12 +96,12 @@ export default combineReducers({
 ### Middleware 
 Between the dispatching of actions and the reducer, it can be introduced a software called middleware to intercept the action before it ever reaches the reducer.
 
-Once middleware receives the action, it can then carry out a number of operations before passing the action along to the reducer, including:
-			* Producing a side effect (e.g., logging state)
-			* Processing the action on its own (e.g., making an asynchronous HTTP request)
-			* Redirecting the action (e.g., to another piece of middleware)
-			* Running some code during the dispatch
-			* Dispatching supplementary actions
+Once middleware receives the action, it can then carry out a number of operations before passing the action along to the reducer, including: 
+   * Producing a side effect (e.g., logging state)
+   * Processing the action on its own (e.g., making an asynchronous HTTP request)
+   * Redirecting the action (e.g., to another piece of middleware)
+   * Running some code during the dispatch
+   * Dispatching supplementary actions
 
 `createStore(reducer, [enhancer])`
 
