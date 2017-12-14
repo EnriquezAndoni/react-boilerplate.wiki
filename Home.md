@@ -6,7 +6,8 @@ This is the home page of my React Boilerplate documentation.
 
 * React guides.
 	* [React Redux.](./Redux)
-	* [Redux Saga.](./Saga)
+	* Redux Middlewares
+	  * [Redux Saga.](./Saga)
 
 * Technical guides.
 	* [Git Flow.](./Gitflow)
