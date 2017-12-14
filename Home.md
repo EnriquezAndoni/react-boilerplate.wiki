@@ -5,10 +5,10 @@ This is the home page of my React Boilerplate documentation.
 ## Table of contents
 
 * React guides.
-        * [React Redux.](./redux)
+	* [React Redux.](./Redux)
 
 * Technical guides.
-	* [Using Git Flow.](./gitflow)
+	* [Using Git Flow.](./Gitflow)
 
 
 ## Wiki features
