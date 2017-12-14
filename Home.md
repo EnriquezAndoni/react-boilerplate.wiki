@@ -9,7 +9,7 @@ This is the home page of my React Boilerplate documentation.
 	* [Redux Saga.](./Saga)
 
 * Technical guides.
-	* [Using Git Flow.](./Gitflow)
+	* [Git Flow.](./Gitflow)
 
 
 ## Wiki features
