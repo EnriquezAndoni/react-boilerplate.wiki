@@ -2,15 +2,15 @@
 
 ## Table of contents
 
-* [Introduction.](#introduction)
-* [Actions.](#actions)
-* [Reducers.](#reducers)
-* [Store.](#store)
-* [React Redux.](#react-redux)
-    * [ 1. mapStateToProps.](#1-mapstatetoprops)
-    * [ 2. Combine Reducers.](#2-combine-reducers)
-    * [ 3. Middleware.](#3-middleware)
-* [More information.](#more-information)
+* [Introduction](#introduction)
+* [Actions](#actions)
+* [Reducers](#reducers)
+* [Store](#store)
+* [React Redux](#react-redux)
+    * [ 1. mapStateToProps](#1-mapstatetoprops)
+    * [ 2. Combine Reducers](#2-combine-reducers)
+    * [ 3. Middleware](#3-middleware)
+* [More information](#more-information)
 
 
 ## Introduction
