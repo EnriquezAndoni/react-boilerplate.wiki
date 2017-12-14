@@ -1,4 +1,4 @@
-# React Redux 
+# React and Redux 
 
 ## Table of contents
 
