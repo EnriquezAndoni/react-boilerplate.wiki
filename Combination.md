@@ -1,4 +1,4 @@
-# React and Redux 
+# Combination
 
 ## Table of contents
 
@@ -11,14 +11,15 @@
 
 ## Introduction
 
-
 react-boilerplate project uses a combination of redux, seamless-immutable and reduxsauce.
 
 ## Redux 
+
 For Redux information visit [react-redux wiki](https://github.com/EnriquezAndoni/react-boilerplate/wiki/Redux).
 
 
 ## Seamless Immutable
+
 Immutable JS data structures which are backwards-compatible with normal Arrays and Objects.
 
 ```
