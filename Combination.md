@@ -6,7 +6,6 @@
 * [Redux](#redux)
 * [Seamless Immutable](#seamless-immutable)
 * [Reduxsauce](#reduxsauce)
-* [Conbination](#combination)
 
 
 ## Introduction
