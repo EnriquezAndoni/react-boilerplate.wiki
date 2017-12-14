@@ -21,7 +21,7 @@ For Redux information visit [react-redux wiki](https://github.com/EnriquezAndoni
 
 Immutable JS data structures which are backwards-compatible with normal Arrays and Objects.
 
-```
+```javascript
 var array = Immutable(["totally", "immutable", {hammer: "Can’t Touch This"}])
 
 array[1] = "I'm going to mutate you!"
