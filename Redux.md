@@ -15,7 +15,11 @@
 
 ## Introduction
 
-react-boilerplate project uses Git Flow to manage branches, features and releases. Git Flow is a set of commands that encapsulates some Git commands in one. It makes easy to use the best practices on projects using Git. So, taking this into account, we are going to start using Git Flow.
+
+react-boilerplate project uses Redux a predictable state container for JavaScript apps.
+
+It helps you write applications that behave consistently, run in different environments (client, server, and native), and are easy to test. On top of that, it provides a great developer experience, such as live code editing combined with a time traveling debugger.
+
 
 ## Actions 
 Actions are JavaScript objects that describe any event that should update the application’s state. These objects must have a **type** property in order to distinguish the specific type of action that occurred.
