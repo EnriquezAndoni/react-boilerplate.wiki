@@ -4,8 +4,12 @@ This is the home page of my React Boilerplate documentation.
 
 ## Table of contents
 
+* React guides.
+        * [React Redux.](./redux)
+
 * Technical guides.
 	* [Using Git Flow.](./gitflow)
+
 
 ## Wiki features
 
