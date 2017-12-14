@@ -8,7 +8,7 @@ This is the home page of my React Boilerplate documentation.
 	* [React Redux.](./Redux)
 	* Middlewares
 	  * [Redux Saga.](./Saga)
-          * [React Router Redux.](./Router)
+         * [React Router Redux.](./Router)
 
 * Technical guides.
 	* [Git Flow.](./Gitflow)
