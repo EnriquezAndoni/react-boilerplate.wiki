@@ -3,14 +3,18 @@
 ### Table of contents
 
 * [Introduction.](#introduction)
-* [Actions.](#Actions)
-* [Reducers.](#Reducers)
-* [Creating a new task.](#creating-a-new-task)
-    * [- 1. Prepare local repository.](#-1-prepare-local-repository)
-    * [- 2. Create your feature.](#-2-create-your-feature)
-    * [- 3. Commit your changes.](#-3-commit-your-changes)
-    * [- 4. Finishing the feature.](#-4-finishing-the-feature)
+* [Actions.](#actions)
+* [Reducers.](#reducers)
+* [Store.](#store)
+* [React Redux.](#react-redux)
+    * [- 1. mapStateToProps.](#-1-mapStateToProps)
+    * [- 2. Middleware.](#-2-Middleware)
 * [More information.](#more-information)
+
+
+### Introduction
+
+react-boilerplate project uses Git Flow to manage branches, features and releases. Git Flow is a set of commands that encapsulates some Git commands in one. It makes easy to use the best practices on projects using Git. So, taking this into account, we are going to start using Git Flow.
 
 ### Actions 
 Actions are JavaScript objects that describe any event that should update the application’s state. These objects must have a **type** property in order to distinguish the specific type of action that occurred.
@@ -67,7 +71,7 @@ store.subscribe(<listener function>)
 ```
 
 
-### React-Redux
+### React Redux
 
 `connect()`  allows you to specify which components should receive which data from the store and **Provider** makes `connect()` work properly. Let’s dive into both of those a bit more.
 
