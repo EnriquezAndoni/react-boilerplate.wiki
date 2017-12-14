@@ -5,11 +5,12 @@ This is the home page of my React Boilerplate documentation.
 ## Table of contents
 
 * React guides.
-	* [React Redux.](./Redux)
+	* [React Redux](./Redux)
 	* Middlewares
-	  * [Redux Saga.](./Saga)
-         * [React Router Redux.](./Router)
-
+         * [Redux Saga](./Saga)
+         * [React Router Redux](./Router)
+	
+      
 * Technical guides.
 	* [Git Flow.](./Gitflow)
 
