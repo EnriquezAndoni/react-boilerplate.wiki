@@ -14,9 +14,9 @@ This is the home page of my React Boilerplate documentation.
 	
       
 * Technical guides.
-	* [Git Flow.](./Gitflow)
-	* [Git commits.](./Git)
-	* [JavaScript Style.](./Style)
+	* [Git Flow](./Gitflow)
+	* [Git Commit Message Style](./Git)
+	* [Frontend JavaScript Style](./Style)
 
 
 ## Wiki features

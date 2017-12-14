@@ -7,9 +7,9 @@
 * [Reducers](#reducers)
 * [Store](#store)
 * [React Redux](#react-redux)
-    * [ 1. mapStateToProps](#1-mapstatetoprops)
-    * [ 2. Combine Reducers](#2-combine-reducers)
-    * [ 3. Middleware](#3-middleware)
+    * [mapStateToProps](#1-mapstatetoprops)
+    * [Combine Reducers](#2-combine-reducers)
+    * [Middleware](#3-middleware)
 * [More information](#more-information)
 
 
@@ -88,7 +88,7 @@ store.subscribe(<listener function>)
 </Provider>
 ```
 
-### 1. mapStateToProps()
+### 1. Message Structure
 Allows you to specify which data from the store you want to be passed to your React component.
 
 * `mapStateToProps()` optional argument, **ownProps**, gives the access to props passed into a connected component.
