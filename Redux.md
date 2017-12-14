@@ -8,7 +8,8 @@
 * [Store.](#store)
 * [React Redux.](#react-redux)
     * [ 1. mapStateToProps.](#1-mapStateToProps)
-    * [ 2. Middleware.](#2-Middleware)
+    * [ 2. Combine Reducers.](#2-combine-reducers)
+    * [ 3. Middleware.](#3-middleware)
 * [More information.](#more-information)
 
 
